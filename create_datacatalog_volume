@@ -1,0 +1,11 @@
+%sql
+CREATE VOLUME IF NOT EXISTS
+analytics_dev.sales_raw.demo_datasets;
+
+
+
+path = "/Volumes/analytics_dev/sales_raw/demo_datasets/"
+
+dbutils.fs.mkdirs(path + "bookstore")
+
+display(dbutils.fs.ls(path))
